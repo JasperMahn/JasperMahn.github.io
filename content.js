@@ -420,8 +420,8 @@ entry({
   ],
   notes: `Next: capacity-test the first 10–20 cells before harvesting the rest. The first pack uses 140 cells to keep weight down; more parallel cells can be added later if more range is needed.`,
   photos: [
-    "2026-12-16-01.jpg | Cutting into the module's plastic with snips, next to the yellow cooling tube",
-    "2026-12-16-02.jpg | Side of the module with the cooling tube pulled back and harvested cell positions marked",
-    "2026-12-16-03.jpg | A heavily corroded cell from near the blown section",
+    "IMG_4812.jpeg | Cutting into the module's plastic with snips, next to the yellow cooling tube",
+    "IMG_4815.jpeg | Side of the module with the cooling tube pulled back and harvested cell positions marked",
+    "IMG_4814.jpeg | A heavily corroded cell from near the blown section",
   ],
 });
