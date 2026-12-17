@@ -11,8 +11,8 @@ status({
   name: "Jasper Mahn",
   location: "San Juan Islands, Washington",
   phase: "Battery",
-  summary: "Harvesting cells from the salvaged Tesla pack: working out the most efficient way to get them out undamaged, and testing them.",
-  updated: "2026-11-06",
+  summary: "Harvesting cells from the salvaged Tesla pack and capacity-testing the first 10–20 before pulling the rest.",
+  updated: "2026-12-16",
 });
 
 
@@ -392,5 +392,35 @@ entry({
   ],
   videos: [
     "2026-11-04-01.mp4 | Tapping a cell out of its plastic holder",
+  ],
+});
+
+entry({
+  date: "2026-12-16",
+  kind: "work",
+  title: "Harvesting more cells",
+  hours: 2,
+  progress: [
+    "Worked out the pack size: about 200 good cells (20S10P) for a 20-mile range, assuming the cells still hold about 80% of their original capacity",
+    "Practiced cutting technique on the Tesla module, with 3 more cells out",
+    "Inspected the harvested cells for dents and corrosion",
+    "Researched reusing the original fuse links and asked the mentor for input; leaning toward spot welding nickel strip instead",
+  ],
+  challenges: [
+    "The cells are set in thick, hard plastic and packed so tightly that it's hard to cut without hitting them",
+    "The metal snips dented and gouged at least one cell",
+    "Some cells near the blown section are corroded",
+  ],
+  learned: [
+    "Voltage shows how full a cell is, not how much it can hold, so every cell needs a capacity test",
+    "Cells have to be tested on DC volts; on AC a good cell can read about 0 V",
+    "18650 cans are thin steel, so a gouge or crease can cause a short later on",
+    "Working from the outside edge in, one cell at a time, works better than cutting between cells",
+  ],
+  notes: `Next: capacity-test the first 10–20 cells before harvesting the rest. About 200 cells is a lot to harvest, test and weld, so a slightly smaller pack with a little less range is still on the table.`,
+  photos: [
+    "2026-12-16-01.jpg | Cutting into the module's plastic with snips, next to the yellow cooling tube",
+    "2026-12-16-02.jpg | Side of the module with the cooling tube pulled back and harvested cell positions marked",
+    "2026-12-16-03.jpg | A heavily corroded cell from near the blown section",
   ],
 });
