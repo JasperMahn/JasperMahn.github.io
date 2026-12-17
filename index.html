@@ -65,7 +65,7 @@
             <thead><tr><th scope="col">Requirement</th><th scope="col">Target</th><th scope="col">What it means for the design</th></tr></thead>
             <tbody>
               <tr><th scope="row">Top speed</th><td class="target">40+ mph</td><td>About 3.5 kW of continuous power to hold 40 mph on flat ground, carrying a rider of about 180 lb plus the battery.</td></tr>
-              <tr><th scope="row">Range</th><td class="target">~20 miles</td><td>At a planning estimate of 75 Wh per mile, the pack needs at least 1,500 Wh of usable energy.</td></tr>
+              <tr><th scope="row">Range</th><td class="target">~20 miles</td><td>At a planning estimate of 75 Wh per mile, 20 miles takes about 1,500 Wh. The first pack is smaller (about 14 miles) to keep weight down, and it can be expanded later.</td></tr>
               <tr><th scope="row">Budget</th><td class="target">Under $1,500</td><td>Used and salvaged parts wherever they can be tested and trusted; new parts where safety depends on them.</td></tr>
               <tr><th scope="row">Timeline</th><td class="target">One school year</td><td>A phased plan, so each stage can be finished, tested and documented before the next one starts.</td></tr>
             </tbody>
@@ -122,7 +122,7 @@
             <h3>Cell source: salvaged, but only if they test well</h3>
             <div class="decision-body">
               <p><strong>Plan A</strong> was 140 new name-brand cells (Samsung 30Q or LG MJ1 class) from verified sellers like 18650batterystore, Fogstar and Illumn. Cheap marketplace listings often sell counterfeit cells with fake brand names.</p>
-              <p><strong>Now:</strong> I have a salvaged Tesla battery pack with one blown section. If its good cells pass testing, they could cover the pack for a fraction of the cost.</p>
+              <p><strong>Now:</strong> I'm harvesting cells from a salvaged Tesla battery pack with one blown section. The first pack uses 140 of them (20S7P) to keep weight down. Adding more cells in parallel later would bring the range up to the 20-mile target.</p>
               <p><strong>Before I trust them:</strong> confirm the exact cell model and datasheet, make sure each cell can handle about 6 A continuous, and capacity- and load-test a sample batch. Building the pack is the highest-risk phase, so it's done with my mentor.</p>
             </div>
           </article>
@@ -133,18 +133,20 @@
     <section class="section section-alt" id="battery" aria-labelledby="battery-h">
       <div class="wrap">
         <h2 id="battery-h">Sizing the battery</h2>
-        <p class="section-intro">How the range and speed targets turn into a pack of 140 cells.</p>
+        <p class="section-intro">How the targets turn into a first pack of 140 salvaged cells, and what it gives up to stay light.</p>
         <ol class="math">
           <li><span class="math-step">Voltage</span><span class="math-work">72 V motor ÷ 3.6 V per cell</span><span class="math-result">20 cells in series (20S)</span></li>
-          <li><span class="math-step">Energy</span><span class="math-work">20 miles × 75 Wh per mile</span><span class="math-result">1,500 Wh minimum</span></li>
-          <li><span class="math-step">Capacity</span><span class="math-work">1,500 Wh ÷ 72 V ≈ 21 Ah, plus a buffer</span><span class="math-result">24.5 Ah target</span></li>
-          <li><span class="math-step">Parallel groups</span><span class="math-work">24.5 Ah ÷ 3.5 Ah per cell</span><span class="math-result">7 in parallel: 20S7P, 140 cells</span></li>
-          <li><span class="math-step">Peak current</span><span class="math-work">6,000 W rated peak ÷ 72 V ≈ 83 A, split across 7 cells</span><span class="math-result">~12 A per cell</span></li>
+          <li><span class="math-step">Cell capacity</span><span class="math-work">2.6 Ah rated × about 80% left after 15 years</span><span class="math-result">~2.1 Ah per cell</span></li>
+          <li><span class="math-step">Parallel groups</span><span class="math-work">7 cells per group × 2.1 Ah</span><span class="math-result">20S7P, 140 cells, ~14.6 Ah</span></li>
+          <li><span class="math-step">Energy</span><span class="math-work">14.6 Ah × 72 V</span><span class="math-result">~1,050 Wh</span></li>
+          <li><span class="math-step">Range</span><span class="math-work">1,050 Wh ÷ 75 Wh per mile</span><span class="math-result">~14 miles</span></li>
           <li><span class="math-step">Continuous current</span><span class="math-work">3,000 W ÷ 72 V ≈ 42 A, split across 7 cells</span><span class="math-result">~6 A per cell</span></li>
-          <li><span class="math-step">Weight</span><span class="math-work">140 cells, before the BMS, box and wiring</span><span class="math-result">~15 lb</span></li>
+          <li><span class="math-step">Peak current</span><span class="math-work">6,000 W rated peak ÷ 72 V ≈ 83 A, split across 7 cells</span><span class="math-result">~12 A per cell</span></li>
+          <li><span class="math-step">Weight</span><span class="math-work">140 cells, before the BMS, box and wiring</span><span class="math-result">~14 lb</span></li>
+          <li><span class="math-step">Room to grow</span><span class="math-work">20S10P: 200 cells, ~1,500 Wh</span><span class="math-result">~20 miles, ~20 lb</span></li>
         </ol>
-        <p class="footnote">The EM150 controller can draw up to 150 A from the battery unless its current limit is set lower, which would be over 20 A per cell in a 7P pack. Its battery-current limit has to be set to match the cells and the BMS.</p>
-        <p class="footnote">75 Wh per mile is a blended estimate for mixed easy and rough terrain, based on similar electric dirt bikes. Gentle riding should beat 20 miles; hard riding on rough ground could drop it to 15 to 17.</p>
+        <p class="footnote">The 80% figure is an assumption until the capacity tests are done. The cells' current rating is still unknown too: old cells built for range may not handle 6 A each, so the controller's battery-current limit has to be set to match the cells and the BMS. Uncapped, the EM150 can draw up to 150 A, over 20 A per cell in a 7P pack.</p>
+        <p class="footnote">75 Wh per mile is a blended estimate for mixed easy and rough terrain, based on similar electric dirt bikes. Gentle riding should go further than these numbers; hard riding on rough ground could cut range by 15 to 25%.</p>
       </div>
     </section>
 
