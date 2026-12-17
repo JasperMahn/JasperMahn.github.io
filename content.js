@@ -367,9 +367,9 @@ entry({
   ],
   challenges: [
     "Cracking the plastic holder without impacting the cells: some cells came out dented",
-    "Every cell in one section read 0 V after showing a charge earlier, and the cause is still being tracked down",
+    "Every cell in one section read 0 V after showing a charge earlier",
     "Reusing the leftover wire bonds as connections and fuses in the new pack doesn't look workable",
-    "The clamp meter's reading fluctuated on its own and at first showed 0 V even on a good cell",
+    "The clamp meter's reading fluctuated on its own and showed 0 V even on a good cell",
     "An efficient method for harvesting all of the pack's cells hasn't been settled yet",
   ],
   learned: [
@@ -380,6 +380,7 @@ entry({
     "A cell's outer wrap is its insulation: the steel can underneath is the negative terminal, so an unwrapped cell shorts easily",
     "How to test cell voltage with a clamp meter",
   ],
+  notes: `Update, Dec 16: the 0 V readings were solved. The meter had been set to AC volts, and battery cells have to be measured on DC volts. The cells weren't dead; the measurement was wrong.`,
   photos: [
     "2026-11-04-01.jpg | Insulated tools and rubber lineman's gloves for working on the live module",
     "2026-11-04-02.jpg | One of the first harvested cells, with a piece of the plastic holder still on its end",
@@ -401,7 +402,7 @@ entry({
   title: "Harvesting more cells",
   hours: 2,
   progress: [
-    "Worked out the pack size: about 200 good cells (20S10P) for a 20-mile range, assuming the cells still hold about 80% of their original capacity",
+    "Worked out the pack size: 140 cells (20S7P) for now to keep weight down, with room to grow to about 200 (20S10P) for the full 20-mile range",
     "Practiced cutting technique on the Tesla module, with 3 more cells out",
     "Inspected the harvested cells for dents and corrosion",
     "Researched reusing the original fuse links and asked the mentor for input; leaning toward spot welding nickel strip instead",
@@ -417,7 +418,7 @@ entry({
     "18650 cans are thin steel, so a gouge or crease can cause a short later on",
     "Working from the outside edge in, one cell at a time, works better than cutting between cells",
   ],
-  notes: `Next: capacity-test the first 10–20 cells before harvesting the rest. About 200 cells is a lot to harvest, test and weld, so a slightly smaller pack with a little less range is still on the table.`,
+  notes: `Next: capacity-test the first 10–20 cells before harvesting the rest. The first pack uses 140 cells to keep weight down; more parallel cells can be added later if more range is needed.`,
   photos: [
     "2026-12-16-01.jpg | Cutting into the module's plastic with snips, next to the yellow cooling tube",
     "2026-12-16-02.jpg | Side of the module with the cooling tube pulled back and harvested cell positions marked",
