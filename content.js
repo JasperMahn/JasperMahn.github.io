@@ -10,9 +10,9 @@
 status({
   name: "Jasper Mahn",
   location: "San Juan Islands, Washington",
-  phase: "Battery",
-  summary: "Harvesting cells from the salvaged Tesla pack and capacity-testing the first 10–20 before pulling the rest.",
-  updated: "2026-12-16",
+  phase: "Chassis teardown",
+  summary: "Stripping the frame down to bare so it can be inspected before the motor mounts are designed.",
+  updated: "2026-12-27",
 });
 
 
@@ -423,5 +423,35 @@ entry({
     "IMG_4812.jpeg | Cutting into the module's plastic with snips, next to the yellow cooling tube",
     "IMG_4815.jpeg | Side of the module with the cooling tube pulled back and harvested cell positions marked",
     "IMG_4814.jpeg | A heavily corroded cell from near the blown section",
+  ],
+});
+
+entry({
+  date: "2026-12-27",
+  kind: "work",
+  title: "Stripping the frame",
+  hours: 2,
+  progress: [
+    "Removed both footpegs, the rear brake pedal and the side stand",
+    "Cleaned dirt-encrusted parts with a wire brush",
+    "Started working out how to remove the rear shock, which is still on the frame",
+    "Set the order for the rest of the frame work: strip, inspect, mock up the motor, weld the mounts, then paint",
+  ],
+  challenges: [
+    "The shock's lower bolt wouldn't slide out, and it wasn't clear whether spring pressure, the swingarm's weight or rust was holding it",
+    "Many parts were caked in dirt, and paint has worn through to bare, rusty metal in several places on the frame tubes",
+  ],
+  learned: [
+    "Paint comes last: welding on motor mounts and battery tabs would burn off a fresh coat",
+    "The shock's spring stays compressed between its own rings, even with the shock off the bike",
+    "The shock's remote reservoir is pressurized, so the shock, hose and reservoir have to come off as one piece",
+  ],
+  photos: [
+    "2026-12-27-01.jpg | The frame at the start of the day, with the shock, swingarm, bars and footpegs still on",
+    "2026-12-27-02.jpg | Side stand off, with its pivot bolt, nut and spring",
+    "2026-12-27-03.jpg | Footpegs, brake pedal, side stand and spring laid out after removal",
+    "2026-12-27-04.jpg | Paint worn through to bare metal on the frame tube beside the shock",
+    "2026-12-27-05.jpg | Bottom of the shock, where its lower bolt joins the Pro-Link linkage",
+    "2026-12-27-06.jpg | Pro-Link linkage under the swingarm",
   ],
 });
